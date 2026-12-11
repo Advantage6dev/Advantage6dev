@@ -8,7 +8,7 @@ I’m a Web Developer focused on building responsive, interactive, and user-frie
 
 I’m currently expanding my frontend development experience while diving deeper into backend development with Node.js.
 
-Checkout My Portfolio [**Ojekunle David-Joy**](https://ojekunledavidjoy-portfolio.vercel.app/)
+Checkout My Portfolio [**Ojekunle David-Joy**](https://www.ojekunledavidjoy.xyz)
 
 ---
 
